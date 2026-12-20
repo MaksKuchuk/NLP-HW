@@ -11,3 +11,6 @@ tokenizer.vocab
 dinov2_VITB_14.onnx
 embeddings.*
 Dataset
+/lab5/.model-cache/
+.idea
+.vscode
