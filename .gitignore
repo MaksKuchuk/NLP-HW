@@ -14,3 +14,9 @@ Dataset
 /lab5/.model-cache/
 .idea
 .vscode
+PrclMeth/lab2/__pycache__/
+PrclMeth/lab2/build_hdf5.py
+PrclMeth/lab2/models/
+PrclMeth/lab2/monitor_kaggle.py
+PrclMeth/lab2/tokenizer/
+PrclMeth/lab2/train_kaggle.py
